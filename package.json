@@ -14,7 +14,9 @@
     "typescript": "^5"
   },
   "dependencies": {
+    "@types/express": "^5.0.6",
     "child_process": "^1.0.2",
+    "express": "^5.2.1",
     "redis": "^6.2.1"
   }
 }

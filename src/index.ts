@@ -3,7 +3,7 @@ import type { MessageType } from "./lib/types";
 import { processor } from "./processor";
 import { initGroup } from "./utils/init";
 
-async function startWorker() {
+export async function startWorker() {
     const consumer_id = Bun.randomUUIDv7();
     try {
         await redisClient.connect();
@@ -48,5 +48,3 @@ async function startWorker() {
         await new Promise(resolve => setTimeout(resolve, 1000));
     }
 }
-
-startWorker();
